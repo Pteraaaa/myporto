@@ -39,4 +39,14 @@ export const projects = [
     image: '/images/netflix.png',
     link: 'https://github.com/Pteraaaaz/NetflixUIClone'
   },
+  {
+    name: 'React To-Do List',
+    category: 'Frontend',
+    description: 'A React To-Do List website',
+    details: 'A more advanced React project building a To-Do List website using advanced React concept such as lifting state up, refs, and portal',
+    tech: ['React'],
+    accent: 'red',
+    image: '/images/todolist.png',
+    link: 'https://github.com/Pteraaaa/React-ToDoList'
+  },
 ];
