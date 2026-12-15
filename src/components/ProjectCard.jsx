@@ -17,9 +17,6 @@ export default function ProjectCard({ project, onClick }) {
         <p className="project-category">{project.category}</p>
         <div className="project-heading">
           <h3>{project.name}</h3>
-          <span className="arrow" aria-hidden="true">
-            ↗
-          </span>
         </div>
         <p className="project-summary">{project.description}</p>
         <div className="tag-list">

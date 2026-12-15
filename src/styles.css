@@ -150,14 +150,6 @@ button {
     gap: 10px;
 }
 
-.status-dot {
-    width: 7px;
-    height: 7px;
-    background: var(--accent);
-    border-radius: 50%;
-    box-shadow: 0 0 12px #c4f26a66;
-}
-
 .hero h1 {
     font-size: clamp(42px, 5.1vw, 66px);
     line-height: 1.1;
@@ -392,12 +384,6 @@ button {
     font-size: 19px;
     letter-spacing: -.04em;
     margin: 0;
-}
-
-.arrow {
-    font-size: 18px;
-    color: var(--accent);
-    flex-shrink: 0;
 }
 
 .project-summary {

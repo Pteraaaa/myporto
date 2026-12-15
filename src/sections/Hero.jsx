@@ -3,7 +3,7 @@ export default function Hero() {
     <section className="hero section-wrap" id="home">
       <div className="hero-copy">
         <p className="eyebrow">
-          <span className="status-dot" /> COMPUTER SCIENCE STUDENT
+          COMPUTER SCIENCE STUDENT
         </p>
         <h1>
           Bryant 

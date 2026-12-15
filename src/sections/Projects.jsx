@@ -28,13 +28,13 @@ export default function Projects() {
             onClick={() => scrollProjects(-1)}
             aria-label="Scroll projects left"
           >
-            ←
+            Back
           </button>
           <button
             onClick={() => scrollProjects(1)}
             aria-label="Scroll projects right"
           >
-            →
+            Next
           </button>
         </div>
       </div>
@@ -48,7 +48,7 @@ export default function Projects() {
         ))}
       </div>
       <p className="scroll-hint">
-        <span>←</span> Scroll to explore more projects <span>→</span>
+        Scroll to explore more projects
       </p>
       <ProjectModal
         project={selectedProject}
