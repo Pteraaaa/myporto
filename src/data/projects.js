@@ -49,4 +49,14 @@ export const projects = [
     image: '/images/todolist.png',
     link: 'https://github.com/Pteraaaa/React-ToDoList'
   },
+  {
+    name: 'Realtime Chat',
+    category: 'Full-stack web',
+    description: 'A real time chat web using SvelteKit and Go with WebSockets',
+    details: 'A real time chat web using SvelteKit and Go using WebSockets for communications. Used to learn SvelteKit and Golang.',
+    tech: ['SvelteKit', 'Gorilla WebSocket', 'SvelteKit', 'Svelte 5'],
+    accent: 'violet',
+    image: '/images/chat.png',
+    link: 'hhttps://github.com/Pteraaaa/RealTime-Chat'
+  },
 ];
