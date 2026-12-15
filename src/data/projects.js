@@ -57,6 +57,6 @@ export const projects = [
     tech: ['SvelteKit', 'Gorilla WebSocket', 'SvelteKit', 'Svelte 5'],
     accent: 'violet',
     image: '/images/chat.png',
-    link: 'hhttps://github.com/Pteraaaa/RealTime-Chat'
+    link: 'https://github.com/Pteraaaa/RealTime-Chat'
   },
 ];
