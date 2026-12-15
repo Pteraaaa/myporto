@@ -28,13 +28,13 @@ export default function Projects() {
             onClick={() => scrollProjects(-1)}
             aria-label="Scroll projects left"
           >
-            &lt
+            &lt;
           </button>
           <button
             onClick={() => scrollProjects(1)}
             aria-label="Scroll projects right"
           >
-            &gt
+            &gt;
           </button>
         </div>
       </div>
